@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora IMC</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Calculadora de Indice de Masa Corporal (IMC)</h1>
+        <p>Conoce tu IMC con tu altura y peso</p>
+    </header>
+
+    <main>
+
+        <section id="datos">
+            <h2>Ingresa tus datos</h2>
+            <p>Ingresa tu altura</p>
+            <input type="number" id="altura" placeholder="Altura en metros" min="0">
+            <p>Ingresa tu peso</p>
+            <input type="number" id="peso" placeholder="Peso en kilogramos" min="0">
+            <input type="button" value="Calcular IMC" id="btnCalcularIMC">
+        </section>
+
+        <section id="calculadoraIMC">
+            <h2>Tu IMC es de: </h2>
+
+            <!-- tarjeta para mostrar el resultado  -->
+            <div class="tarjetaResultado">
+                <p id="resultadoIMC"></p>
+            </div>
+
+            <!-- aclaración de q el imc no mide el % de grasa ni musculo -->
+            <h5>Aunque el IMC es una herramienta útil para evaluar rápidamente la salud general en relación con el peso,
+                no distingue entre masa grasa y masa muscular.
+            </h5>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 moon :D | Contacto: 90231@alumnos.utleon.edu.mx </p>
+    </footer>
+    <script src="js/calculador.js"></script>
+</body>
+
+</html>

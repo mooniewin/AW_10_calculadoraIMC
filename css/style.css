@@ -1,0 +1,183 @@
+/* pa todo alv */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fef5f7; /* este mero pa el body */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* header */
+header {
+    background-color: #f8bbd0; /* rosita medio */
+    padding: 30px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2em;
+    opacity: 0.9;
+}
+
+/* main */
+main {
+    background-color: #fce4ec; /* este rosita de fondo */
+    flex: 1;
+    display: flex;
+    gap: 30px;
+    padding: 40px;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* las secciones */
+section {
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    padding: 30px;
+}
+
+/* los datos */
+#datos {
+    width: 300px;
+    text-align: center;
+}
+
+#datos h2 {
+    color: #f48fb1; /* este tmb pa btn */
+    margin-bottom: 20px;
+}
+
+#datos p {
+    color: #888;
+    margin-bottom: 10px;
+    font-size: 0.9em;
+}
+
+#altura, #peso {
+    width: 100%;
+    padding: 15px;
+    font-size: 16px;
+    border: 2px solid #f8bbd0; /* para q sea rosita */
+    border-radius: 10px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+#btnCalcularIMC {
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+    background-color: #f48fb1; 
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease; /* con animacion */
+    margin-top: 10px;
+}
+
+#btnCalcularIMC:hover {
+    background-color: #f06292; /* rosita más oscuro */
+    transform: translateY(-2px); /*pa q se mueve arriba */
+    box-shadow: 0 5px 15px rgba(244, 143, 177, 0.3);
+}
+
+/* para la caja de la calculadora */
+#calculadoraIMC {
+    width: 500px;
+}
+
+#calculadoraIMC h2 {
+    color: #f48fb1;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#calculadoraIMC h5 {
+    color: #999;
+    font-size: 0.8em;
+    text-align: center;
+    margin-top: 20px;
+    line-height: 1.4;
+}
+
+/* el resultado en una tarjeta */
+.tarjetaResultado {
+    background-color: #ffe8f0;
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+}
+
+/* resultado del calculo del imc */
+#resultadoIMC strong {
+    font-size: 2em !important; /* para q se vea bn grandeote */
+    color: #f48fb1;
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* la categoria */
+#resultadoIMC span {
+    font-style: italic;
+    font-size: 1.5em;
+    color: #f06292;
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* la imagen */
+#resultadoIMC img {
+    width: 200px;
+    margin: 5px 0;
+}
+
+/* el mensaje */
+#resultadoIMC small {
+    color: #666;
+    font-size: 0.9em;
+    display: block;
+    margin-top: 15px;
+    line-height: 1.4;
+}
+
+/* footer */
+footer {
+    background-color: #f8bbd0;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+footer p {
+    font-size: 1.1em;
+}
+
+/* poquito responsivo */
+@media (max-width: 768px) {
+    main {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    #calculadoraIMC, #datos {
+        width: 100%;
+        max-width: 400px;
+    }
+}
